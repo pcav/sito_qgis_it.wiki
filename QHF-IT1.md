@@ -2,6 +2,15 @@
 
 ## A cosa serve
 
+La HF non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
+Ci sarà spazio per chi vuole:
+* scrivere codice
+* traddurre
+* scrivere documentazione
+* presentare il proprio lavoro
+* chiedere e dare consigli
+* fare proposte di collaborazione
+* e alltro che non immagino qui ed ora.
 
 ## Dove e quando
 
@@ -21,16 +30,6 @@ Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure d
 ## Programma
 
 Nessun programma: chi partecipa determinerà gli argomenti e le priorità.
-La HF non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
-Ci sarà spazio per chi vuole:
-* scrivere codice
-* traddurre
-* scrivere documentazione
-* presentare il proprio lavoro
-* chiedere e dare consigli
-* fare proposte di collaborazione
-* e alltro che non immagino qui ed ora.
-
 Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
 * Stefano Campus e Matteo Ghetta: stato della traduzione della GUI
 
@@ -50,6 +49,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito
 
 | # | Nome | Ora di arrivo | Ora di partenza | Provenienza | Note |
 | --- | --- | --- | --- | --- | --- | --- |
+
 |**1**|Paolo Cavallini|10:00|18:00| Pontedera (PI) | |
 |**2**| | | | | |
 
