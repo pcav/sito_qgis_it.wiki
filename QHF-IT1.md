@@ -47,7 +47,7 @@ Se possibile porteremo il solito junk food da sviluppatore (pizze et similia) di
 
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito
 
-* # , Nome, Ora di arrivo-Ora di partenza, Provenienza, Note
+* num, Nome, Ora di arrivo-Ora di partenza, Provenienza, Note
 * **1**, Paolo Cavallini 10:00-18:00, Pontedera (PI)
 
 ## Cosa serve
