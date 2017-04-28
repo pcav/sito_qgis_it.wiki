@@ -49,7 +49,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito
 
 * num, Nome, Ora di arrivo-Ora di partenza, Provenienza, Note
 * **1**, Paolo Cavallini 10:00-18:00, Pontedera (PI)
-
+* **2**, Stefano Campus 10:00-18:00, Torino
 ## Cosa serve
 
 * computer
