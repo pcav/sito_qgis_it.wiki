@@ -5,12 +5,12 @@
 La HF non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
 Ci sarà spazio per chi vuole:
 * scrivere codice
-* traddurre
+* tradurre
 * scrivere documentazione
 * presentare il proprio lavoro
 * chiedere e dare consigli
 * fare proposte di collaborazione
-* e alltro che non immagino qui ed ora.
+* e altro che non immagino qui ed ora.
 
 ## Dove e quando
 
