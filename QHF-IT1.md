@@ -50,6 +50,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 1. Paolo Cavallini 10:00-18:00, Pontedera (PI)
 1. Stefano Campus 10:00-18:00, Torino
 1. Luca Mandolesi 10:00-18:00, Rimini (RN)
+1. Giuseppe Guarino 10:00-18:00, Bologna
 
 ## Cosa serve
 
