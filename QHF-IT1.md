@@ -52,6 +52,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 1. Luca Mandolesi 10:00-18:00, Rimini (RN)
 1. Giuseppe Guarino 10:00-18:00, Bologna
 1. Salvatore Fiandaca 10:00 -18:00, Capannori (LU)
+1. Enzo Cocca 10:00 - 18:00, Napoli
 
 ## Cosa serve
 
