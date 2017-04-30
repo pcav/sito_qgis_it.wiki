@@ -34,6 +34,9 @@ Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure d
 Nessun programma: chi partecipa determinerà gli argomenti e le priorità.
 Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
 * Stefano Campus e Matteo Ghetta: stato della traduzione della GUI
+* Enrico Ferreguti: GooGIS, un plugin per la condivisione di dati geografici ed il lavoro di gruppo in cloud.
+* Enrico Ferreguti: go2mapillary, plugin per QGIS3.
+* QGIS-IT ed istituzioni: Casi studio di soluzioni Open Source e diffusione di buone prassi.
 
 ## Cibo
 
@@ -55,6 +58,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, Or
 1. Giuseppe Guarino 10:00-18:00, Bologna
 1. Salvatore Fiandaca 10:00 -18:00, Capannori (LU)
 1. Enzo Cocca 10:00 - 18:00, Napoli
+1. Enrico Ferreguti 10:00-18:00, Padova
 
 ## Cosa serve
 
