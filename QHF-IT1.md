@@ -12,6 +12,8 @@ Ci sarà spazio per chi vuole:
 * fare proposte di collaborazione
 * e altro che non immagino qui ed ora.
 
+Ai partecipanti verranno dati Prodigiosi Gadgets QGIS ;)
+
 ## Dove e quando
 
 * Sala Atelier presso la Sala Borsa di Bologna, Piazza Nettuno 3 (il cuore di Blogna, facilmente raggiungibile a piedi dalla stazione FS)
