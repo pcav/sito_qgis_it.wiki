@@ -34,9 +34,10 @@ Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure d
 Nessun programma: chi partecipa determinerà gli argomenti e le priorità.
 Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
 * Stefano Campus e Matteo Ghetta: stato della traduzione della GUI
-* Enrico Ferreguti: GooGIS, un plugin per la condivisione di dati geografici ed il lavoro di gruppo in cloud.
-* Enrico Ferreguti: go2mapillary, plugin per QGIS3.
-* QGIS-IT ed istituzioni: Casi studio di soluzioni Open Source e diffusione di buone prassi.
+* Enrico Ferreguti: GooGIS, un plugin per la condivisione di dati geografici ed il lavoro di gruppo in cloud
+* Enrico Ferreguti: go2mapillary, plugin per QGIS3
+* QGIS-IT ed istituzioni: Casi studio di soluzioni Open Source e diffusione di buone prassi
+* QGIS Bug Squashing Party, sulla falsariga di https://wiki.debian.org/BSP
 
 ## Cibo
 
