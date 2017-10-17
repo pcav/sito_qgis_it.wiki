@@ -47,6 +47,7 @@ Pranzo in sede e cena sociale
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito (_num, Nome, giorni di partecipazione, Provenienza, Note_):
 
 1. Matteo Ghetta, domenica lunedì, Amburgo
+2. Stefano Campus, domenica lunedì, Torino 
 
 ## Cosa serve
 
