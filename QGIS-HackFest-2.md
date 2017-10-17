@@ -1,4 +1,4 @@
-# Seconda HackFest italiana di QGIS
+# Secondo Incontro degli Utenti Italiani di QGIS
 
 ## A cosa serve
 
