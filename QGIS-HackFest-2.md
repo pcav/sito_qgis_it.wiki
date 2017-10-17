@@ -36,7 +36,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità.
 Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
 
 * breve workshop sulla creazione di test automatici per Processing (QGIS 3)
-
+* mi piacerebbe si parlasse di plugin: creazione ex novo, porting da QGIS 2.x a QGIS 3 (stefano campus)
 
 ## Cibo
 
