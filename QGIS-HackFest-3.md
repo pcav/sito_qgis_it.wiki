@@ -44,6 +44,7 @@ Pranzo in sede e cena sociale
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Provenienza, Note):
 
 1, Matteo Ghetta, Amburgo
+
 2, Federico Gianoli, Ispra (Va)
 
 ## Cosa serve
