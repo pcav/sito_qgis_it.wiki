@@ -21,7 +21,7 @@ Ci sarà spazio per chi vuole:
 
 Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure direttamente a Matteo Ghetta matteo.ghetta@gmail.com
 
-Sponsors e Patrocinio
+## Sponsors e Patrocinio
 
 * Organizzatori del convegno INPUT https://sites.google.com/view/input2018/home?authuser=0 che mettono a disposizione aula con WIFI e cibo
 * Associazione GFOSS.it
