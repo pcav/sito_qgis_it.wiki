@@ -1,7 +1,7 @@
 # Terzo Incontro degli Utenti Italiani di QGIS
 A cosa serve
 
-La HackFest (o Hackalton o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
+La HackFest (o Hackathon o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
 
 Ci sarà spazio per chi vuole:
 
@@ -33,7 +33,7 @@ Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure d
 Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
 
 * discussione sul miglioramento di QGIS Italia: diventiamo sponsor bronze di QGIS? Finanziamo campagna di crowdfounding, proponiamo progetti interni....
-* breve workshop sulla Traduzione in Transifex (Stefano Campus?)
+* breve workshop sulla Traduzione in Transifex (Stefano Campus)
 * come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
 
 
