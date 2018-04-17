@@ -20,9 +20,11 @@ Ci sarà spazio per chi vuole:
 ## Contatti
 
 Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure direttamente a Matteo Ghetta matteo.ghetta@gmail.com
-Sponsors
+
+Sponsors e Patrocinio
 
 * Organizzatori del convegno INPUT https://sites.google.com/view/input2018/home?authuser=0 che mettono a disposizione aula con WIFI e cibo
+* Associazione GFOSS.it
 * i partecipanti doneranno il loro tempo
 
 
@@ -48,6 +50,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 2, Federico Gianoli, Ispra (Va)
 
 3, Salvatore Fiandaca, Pigrecoinfinito (Lu)
+
+4, Stefano Campus, Torino, GFOSS.it/Regione Piemonte
 
 ## Cosa serve
 
