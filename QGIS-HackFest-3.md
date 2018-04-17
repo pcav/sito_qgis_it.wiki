@@ -52,6 +52,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 3, Salvatore Fiandaca, Pigrecoinfinito (Lu)
 
 4, Stefano Campus, Torino, GFOSS.it/Regione Piemonte
+
 5, Pierluigi De Rosa, Onegis-Unipg Perugia
 
 ## Cosa serve
