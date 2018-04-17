@@ -1,4 +1,4 @@
-# Secondo Incontro degli Utenti Italiani di QGIS
+# Terzo Incontro degli Utenti Italiani di QGIS
 A cosa serve
 
 La HackFest (o Hackalton o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
@@ -46,6 +46,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 1, Matteo Ghetta, Amburgo
 
 2, Federico Gianoli, Ispra (Va)
+
+3, Salvatore Fiandaca, Pigrecoinfinito (Lu)
 
 ## Cosa serve
 
