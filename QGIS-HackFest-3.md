@@ -35,7 +35,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 * come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
 
 
-##Cibo
+## Cibo
 
 Pranzo in sede e cena sociale
 
