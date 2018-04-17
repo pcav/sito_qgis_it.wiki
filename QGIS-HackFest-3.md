@@ -5,13 +5,13 @@ La HackFest (o Hackalton o incontro di persone interessate a QGIS o qualunque al
 
 Ci sarà spazio per chi vuole:
 
-    scrivere codice
-    tradurre
-    scrivere documentazione
-    presentare il proprio lavoro
-    chiedere e dare consigli
-    fare proposte di collaborazione
-    fare due chiacchiere con persone sentite solo per email
+* scrivere codice
+* tradurre
+* scrivere documentazione
+* presentare il proprio lavoro
+* chiedere e dare consigli
+* fare proposte di collaborazione
+* fare due chiacchiere con persone sentite solo per email
 
 ## Dove e quando
 
