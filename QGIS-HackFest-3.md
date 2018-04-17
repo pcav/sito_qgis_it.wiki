@@ -1,0 +1,55 @@
+# Secondo Incontro degli Utenti Italiani di QGIS
+A cosa serve
+
+La HackFest (o Hackalton o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
+
+Ci sarà spazio per chi vuole:
+
+    scrivere codice
+    tradurre
+    scrivere documentazione
+    presentare il proprio lavoro
+    chiedere e dare consigli
+    fare proposte di collaborazione
+    fare due chiacchiere con persone sentite solo per email
+
+## Dove e quando
+
+    9 settembre 2018 a Viberbo, ospitati dal convegno INPUT
+
+## Contatti
+
+Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure direttamente a Matteo Ghetta matteo.ghetta@gmail.com
+Sponsors
+
+* Organizzatori del convegno INPUT https://sites.google.com/view/input2018/home?authuser=0 che mettono a disposizione aula con WIFI e cibo
+* i partecipanti doneranno il loro tempo
+
+
+## Programma
+
+Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
+
+* discussione sul miglioramento di QGIS Italia: diventiamo sponsor bronze di QGIS? Finanziamo campagna di crowdfounding, proponiamo progetti interni....
+* breve workshop sulla Traduzione in Transifex (Stefano Campus?)
+* come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
+
+
+##Cibo
+
+Pranzo in sede e cena sociale
+
+## Partecipazione
+
+Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, giorni di partecipazione, Provenienza, Note):
+
+    Matteo Ghetta, domenica, Amburgo
+
+## Cosa serve
+
+    computer
+    meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
+
+## Risultati
+
+Da discutere a fine hackfest
