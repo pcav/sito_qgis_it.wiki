@@ -43,12 +43,11 @@ Pranzo in sede e cena sociale
 
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, giorni di partecipazione, Provenienza, Note):
 
-    Matteo Ghetta, domenica, Amburgo
+Matteo Ghetta, domenica, Amburgo
 
 ## Cosa serve
 
-    computer
-    meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
+Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
 
 ## Risultati
 
