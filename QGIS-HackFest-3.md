@@ -41,9 +41,9 @@ Pranzo in sede e cena sociale
 
 ## Partecipazione
 
-Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, giorni di partecipazione, Provenienza, Note):
+Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Provenienza, Note):
 
-Matteo Ghetta, domenica, Amburgo
+Matteo Ghetta, Amburgo
 
 ## Cosa serve
 
