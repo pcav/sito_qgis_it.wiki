@@ -35,6 +35,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 * discussione sul miglioramento di QGIS Italia: diventiamo sponsor bronze di QGIS? Finanziamo campagna di crowdfounding, proponiamo progetti interni....
 * breve workshop sulla Traduzione in Transifex (Stefano Campus)
 * come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
+* che cosa è la [certificazione](http://changelog.qgis.org/en/qgis/certifyingorganisation/list/) e come ottenerla (Paolo Cavallini o Matteo Ghetta) 
 
 
 ## Cibo
