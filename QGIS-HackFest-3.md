@@ -15,7 +15,7 @@ Ci sarà spazio per chi vuole:
 
 ## Dove e quando
 
-9 sabato settembre 2018 a Viberbo, ospitati dal convegno INPUT
+sabato 8 settembre 2018 a Viberbo, ospitati dal convegno INPUT
 
 ## Contatti
 
