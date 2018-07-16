@@ -36,6 +36,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 * breve workshop sulla Traduzione in Transifex (Stefano Campus)
 * come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
 * che cosa è la [certificazione](http://changelog.qgis.org/en/qgis/certifyingorganisation/list/) e come ottenerla (Paolo Cavallini o Matteo Ghetta) 
+* il progetto pyArchInit, da un plugin "per divertimento" ad un modello di business. Cosa è stato fatto, come abbiamo lavorato, cosa vorreste che facessimo, suggerimenti per migliorarci.
 
 
 ## Cibo
@@ -55,6 +56,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 4, Stefano Campus, Torino, GFOSS.it/Regione Piemonte
 
 5, Pierluigi De Rosa, Onegis-Unipg Perugia
+
+6, Luca Mandolesi, progetto pyArchInit (RN)
 
 ## Cosa serve
 
