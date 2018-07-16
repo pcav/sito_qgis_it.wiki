@@ -57,7 +57,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 
 5, Pierluigi De Rosa, Onegis-Unipg Perugia
 
-6, Luca Mandolesi, progetto pyArchInit (RN)
+6, Luca Mandolesi, progetto pyArchInit-QGIS per archeologi (RN)
 
 ## Cosa serve
 
