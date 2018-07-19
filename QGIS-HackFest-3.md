@@ -59,6 +59,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 
 6, Luca Mandolesi, progetto pyArchInit-QGIS per archeologi (RN)
 
+7, Lorenzo Pieri, Empoli (FI)
+
 ## Cosa serve
 
 Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
