@@ -37,7 +37,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 * come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
 * che cosa è la [certificazione](http://changelog.qgis.org/en/qgis/certifyingorganisation/list/) e come ottenerla (Paolo Cavallini o Matteo Ghetta) 
 * il progetto pyArchInit, da un plugin "per divertimento" ad un modello di business. Cosa è stato fatto, come abbiamo lavorato, cosa vorreste che facessimo, suggerimenti per migliorarci.
-* [HfcQGIS](https://github.com/pigreco/HfcQGIS): Help funzioni calcolatore di campi di QGIS - presenta (Totò Fiandaca)
+* [HfcQGIS](https://github.com/pigreco/HfcQGIS/blob/master/README.md): Help funzioni calcolatore di campi di QGIS - presenta (Totò Fiandaca)
 
 
 ## Cibo
