@@ -48,19 +48,19 @@ Pranzo in sede e cena sociale
 
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Provenienza, Note):
 
-1, Matteo Ghetta, Amburgo
+1. Matteo Ghetta, Amburgo
 
-2, Federico Gianoli, Ispra (Va)
+2. Federico Gianoli, Ispra (Va)
 
-3, Salvatore Fiandaca, Pigrecoinfinito (Lu)
+3. Salvatore Fiandaca, Pigrecoinfinito (Lu)
 
-4, Stefano Campus, Torino, GFOSS.it/Regione Piemonte
+4. Stefano Campus, Torino, GFOSS.it/Regione Piemonte
 
-5, Pierluigi De Rosa, Onegis-Unipg Perugia
+5. Pierluigi De Rosa, Onegis-Unipg Perugia
 
-6, Luca Mandolesi, progetto pyArchInit-QGIS per archeologi (RN)
+6. Luca Mandolesi, progetto pyArchInit-QGIS per archeologi (RN)
 
-7, Lorenzo Pieri, Empoli (FI)
+7. Lorenzo Pieri, Empoli (FI)
 
 ## Cosa serve
 
