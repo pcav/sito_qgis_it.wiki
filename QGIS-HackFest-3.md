@@ -62,6 +62,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 
 7. Lorenzo Pieri, Empoli (FI)
 
+8. Paolo Cavallini (Pontedera)
+
 ## Cosa serve
 
 Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
