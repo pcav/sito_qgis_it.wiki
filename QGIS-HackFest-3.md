@@ -52,7 +52,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 
 2. Federico Gianoli, Ispra (Va)
 
-3. Salvatore Fiandaca, Pigrecoinfinito (Lu)
+3. ~~Salvatore Fiandaca, Pigrecoinfinito (Lu)~~
 
 4. Stefano Campus, Torino, GFOSS.it/Regione Piemonte
 
