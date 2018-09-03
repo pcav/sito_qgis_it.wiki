@@ -64,6 +64,10 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 
 8. Paolo Cavallini (Pontedera)
 
+9. Valerio De Luca (Roma)
+
+10. Luca Moiana (Roma)
+
 ## Cosa serve
 
 Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
