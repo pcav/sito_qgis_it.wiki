@@ -68,6 +68,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 
 10. Luca Moiana (Roma)
 
+11. Luca Buoncristiani (Foligno)
+
 ## Cosa serve
 
 Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
