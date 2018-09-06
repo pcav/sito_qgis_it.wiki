@@ -37,6 +37,7 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 * come contribuire alla documentazione in modo rapido ed efficiente (Matteo Ghetta) 
 * che cosa è la [certificazione](http://changelog.qgis.org/en/qgis/certifyingorganisation/list/) e come ottenerla (Paolo Cavallini o Matteo Ghetta) 
 * il progetto pyArchInit, da un plugin "per divertimento" ad un modello di business. Cosa è stato fatto, come abbiamo lavorato, cosa vorreste che facessimo, suggerimenti per migliorarci.
+* progetto di tesina triennale concernente la realizzazione di una applicazione in Python in futuro integrabile con QGIS per l'estrazione dei contorni da immagini archeologiche (es. Unità Stratigrafiche). Consigli (ben accetti!) per potenziare e migliorare tale progetto.
 * [HfcQGIS](https://github.com/pigreco/HfcQGIS/blob/master/README.md): Help funzioni calcolatore di campi di QGIS - presenta (Totò Fiandaca)
 
 
@@ -71,6 +72,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 11. Luca Buoncristiani (Foligno)
 
 12. Enrico Ferreguti (Padova)
+
+13. Francesco Ferraro, Monsummano Terme (PT)
 
 ## Cosa serve
 
