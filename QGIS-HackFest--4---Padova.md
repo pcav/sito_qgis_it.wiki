@@ -1,0 +1,61 @@
+# Quarto Incontro degli Utenti Italiani di QGIS
+A cosa serve
+
+La HackFest (o Hackathon o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
+
+Ci sarà spazio per chi vuole:
+
+* scrivere codice
+* tradurre
+* scrivere documentazione
+* presentare il proprio lavoro
+* chiedere e dare consigli
+* fare proposte di collaborazione
+* fare due chiacchiere con persone sentite solo per email
+* bere qualche QBirra
+* tanto altro
+
+## Dove e quando
+
+Padova, 23-24 febbraio 2019 alla fine del convegno FOSS4G. 
+
+## Contatti
+
+Per qualunque questione, scrivete alla lista di discussione di QGIS-IT, oppure direttamente a Matteo Ghetta matteo.ghetta@gmail.com, gianoli.federico@gmail.com, skampus@gmail.com
+
+## Sponsors e Patrocinio
+
+* Associazione GFOSS.it
+* i partecipanti doneranno il loro tempo
+
+
+## Programma
+
+Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se avete argomenti su cui volete lavorare, per cortesia aggiungeteli qui di seguito:
+
+
+* futuro di QGIS IT: come gestiamo i fondi? Diventiamo sponsor di QGIS?
+* breve workshop sulla Traduzione in Transifex (Stefano Campus)
+
+
+## Cibo
+
+
+## Partecipazione
+
+Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Provenienza, Note):
+
+#. Matteo Ghetta, Brunico
+
+#. Federico Gianoli, Ispra (Va)
+
+#. Stefano Campus, Torino, GFOSS.it/Regione Piemonte
+
+
+## Cosa serve
+
+Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o comunque quelli che intendete utilizzare
+
+## Risultati
+
+Da discutere a fine hackfest
