@@ -17,7 +17,7 @@ Ci sarà spazio per chi vuole:
 
 ## Dove e quando
 
-Padova, 23-24 febbraio 2019 alla fine del convegno FOSS4G. 
+Padova, 23-24 febbraio 2019, come appuntamento entro l'evento FOSS4G Italia 2019
 
 ## Contatti
 
