@@ -46,11 +46,9 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Provenienza, Note):
 
 #. Matteo Ghetta, Brunico
-
 #. Federico Gianoli, Ispra (Va)
-
 #. Stefano Campus, Torino, GFOSS.it/Regione Piemonte
-
+#. Paolo Cavallini, QGIS.ORG
 
 ## Cosa serve
 
