@@ -35,7 +35,10 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
 
 
 * futuro di QGIS IT: come gestiamo i fondi? Diventiamo sponsor di QGIS?
-* breve workshop sulla Traduzione in Transifex (Stefano Campus)
+* Traduzione di QGIS (Stefano Campus):
+       * stato traduzione varie componenti (GUI, Documentazione)
+       * governance traduzione italiana (traduttori, revisori)
+       * miglioramenti flusso traduzioni da sottoporre a qgis.org
 
 
 ## Cibo
