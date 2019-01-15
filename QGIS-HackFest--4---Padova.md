@@ -52,6 +52,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 2. Federico Gianoli, Ispra (Va)
 3. Stefano Campus, Torino, GFOSS.it/Regione Piemonte
 4. Paolo Cavallini, QGIS.ORG
+5. Enrico ferreguti, Padova
 
 ## Cosa serve
 
