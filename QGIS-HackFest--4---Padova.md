@@ -1,6 +1,7 @@
 # Quarto Incontro degli Utenti Italiani di QGIS
 A cosa serve
 
+A migliorare QGIS.
 La HackFest (o Hackathon o incontro di persone interessate a QGIS o qualunque altro modo vi piaccia) non è solo per sviluppatori: tutti possono partecipare, per l'obiettivo che gli interessa di più.
 
 Ci sarà spazio per chi vuole:
