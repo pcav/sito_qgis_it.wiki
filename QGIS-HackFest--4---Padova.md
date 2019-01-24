@@ -40,6 +40,8 @@ Nessun programma: chi partecipa determinerà gli argomenti e le priorità. Se av
        b) governance traduzione italiana (traduttori, revisori);
        c) miglioramenti flusso traduzioni da sottoporre a qgis.org.
 * Come aprire ticket col sistema di segnalazione bachi di QGIS. È necessario avere un account attivo su https://issues.qgis.org
+* Pulizia ticket https://issues.qgis.org: verifica dei ticket ancora validi, duplicati, versioni di QGIS, ecc
+* Sfoltimento issues della documentazione di QGIS (https://github.com/qgis/QGIS-Documentation/issues): pulizia issue vecchie e/o non più valide, differenziazione versione QGIS, aggiunta milestone (e perché no anche qualche PR per chiuderne alcune ;) )
 
 
 ## Cibo
