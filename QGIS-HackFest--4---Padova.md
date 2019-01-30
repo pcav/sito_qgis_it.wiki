@@ -8,7 +8,7 @@ Ci sarà spazio per chi vuole:
 * scrivere codice
 * tradurre
 * scrivere documentazione
-* presentare il proprio lavoro
+* presentare il proprio lavoro (è presente un proiettore)
 * dare consigli
 * fare proposte di collaborazione
 * fare due chiacchiere con persone sentite solo per email
@@ -17,7 +17,8 @@ Ci sarà spazio per chi vuole:
 
 ## Dove e quando
 
-Padova, 23-24 febbraio 2019, come appuntamento entro l'evento FOSS4G Italia 2019
+Padova, 23-24 febbraio 2019, come appuntamento entro l'evento FOSS4G Italia 2019.
+L'HF si terrà in via Ognissanti 39, negli spazi del Master in GIScience. 
 
 ## Contatti
 
