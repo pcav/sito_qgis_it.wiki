@@ -58,10 +58,9 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 4. Paolo Cavallini, QGIS.ORG
 5. Enrico ferreguti, Padova
 6. Rocco Pispico, Torino, ARPA Piemonte
-7. Luca Lanteri, Torino, ARPA Piemonte
-8. Alberto Grava, Treviso
-9. Alessandro Cristofori, Oxford UK
-10. Consuelo Zondini, Ravenna
+7. Alberto Grava, Treviso
+8. Alessandro Cristofori, Oxford UK
+9. Consuelo Zondini, Ravenna
 
 ## Cosa serve
 
