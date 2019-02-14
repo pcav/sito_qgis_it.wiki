@@ -60,6 +60,8 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 6. Rocco Pispico, Torino, ARPA Piemonte
 7. Luca Lanteri, Torino, ARPA Piemonte
 8. Alberto Grava, Treviso
+9. Alessandro Cristofori, Oxford UK
+10. Consuelo Zondini, Ravenna
 
 ## Cosa serve
 
