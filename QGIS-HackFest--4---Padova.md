@@ -61,6 +61,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 7. Alberto Grava, Treviso
 8. Alessandro Cristofori, Oxford UK
 9. Consuelo Zondini, Ravenna
+10. Marco Cecchinato, Treviso, Arpa Veneto
 
 ## Cosa serve
 
