@@ -69,4 +69,6 @@ Computer, meglio se avete installato gli strumenti di sviluppo (git ecc.), o com
 
 ## Risultati
 
-Da discutere a fine hackfest
+* chiusura ticket per la oramai pensionata 2.18
+* workshop per traduzione
+* discussione del prossimo QGIS Summer Camp a Padova
