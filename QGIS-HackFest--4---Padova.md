@@ -64,7 +64,7 @@ Per cortesia aggiungete il vostro nome e dettagli qui di seguito (num, Nome, Pro
 10. Marco Cecchinato, Treviso, Arpa Veneto
 11. Daniele Codato, Master GisScience Unipd
 12. Andrea Semenzato, Mestre
-13. Alessandro Pasotti
+13. Alessandro Pasotti, Torino
 14. Chiara Ferrario, Monselice
 
 ## Cosa serve
